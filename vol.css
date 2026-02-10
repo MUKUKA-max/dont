@@ -1,0 +1,119 @@
+*{
+  text-align: center;
+}
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(#3acee4,#b2d6d3);
+}
+
+form input, form textarea {
+  width: 60%;
+  margin: 0.5rem 0;
+  padding: 0.5rem;
+}
+
+button {
+  padding: 0.6rem 1.2rem;
+  background: #008080;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 25px;
+}
+ button:hover {
+  background-color: brown;
+ }
+.content{
+  text-align: left;
+  font-size: medium;
+  background: linear-gradient(#3acee4, #b2d6d3);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  color: black;
+  padding-top: 12%;
+  padding-bottom: 15%;
+  }
+     /*card styles*/
+
+
+.highlights-2 {
+  padding-top: 12%;
+  padding-bottom: 3%;
+}
+.highlights-2 .cards-2 {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.card-2 {
+  background-color: lightcyan;
+  padding: 1.5rem;
+  border-radius: 12px;
+  width: 40%;
+  height: 20%;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  cursor: pointer;
+  font-weight: 300;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-size: large;
+}
+.card-2{
+  transition: transorm 0.3 ease;
+}
+.card-2:hover {
+  transform: scale(1.05);
+  box-shadow: #008080;
+  background-color: peru;
+}
+
+  /*contacts details*/
+
+  
+.cont {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    max-width: 1200px;
+    width: 90%;
+    padding-top: 3%;
+    padding-bottom: 2%;
+    margin-top: 3%;
+    margin-left: 50px;
+   
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    min-width: 250px;
+    max-width: 270px;
+}
+
+.icon {
+    background-color: #3b5d9f;
+    color: white;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 15px;
+}
+
+.icon i {
+    font-size: 20px;
+}
+
+.info .title {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.info p {
+    margin: 5px;
+}
